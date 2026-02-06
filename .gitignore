@@ -1,0 +1,16 @@
+# Python virtual environments
+.conda/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Temporary files from our session
+temp_page_*.txt
+
+# It is good practice to not commit large data files to Git.
+# You can remove the lines below if you wish to track these files.
+*.pdf
+final_student_data.csv
